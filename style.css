@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex; /* Dùng flexbox để căn chỉnh sidebar và main content */
+    background-color: #f4f4f4;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #333;
+    color: white;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    position: fixed; /* Giữ menu sidebar cố định khi cuộn */
+}
+
+.sidebar a {
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    display: block;
+}
+
+.sidebar a:hover {
+    background-color: #575757;
+}
+
+/* Main Content */
+main {
+    margin-left: 200px; /* Đẩy nội dung chính sang phải bằng chiều rộng của sidebar */
+    padding: 20px;
+    width: 100%;
+}
+
+.section-content {
+    margin-bottom: 30px;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* Profile Section */
+.profile-container {
+    display: flex;
+    align-items: center;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Tạo ảnh tròn */
+    margin-right: 20px;
+}
+
+.profile-info {
+    font-size: 1.1em;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Abilities and Languages Sections */
+.skills-container, .languages-container {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap; /* Cho phép các cột tự động xuống dòng */
+    margin-top: 10px;
+}
+
+.skill-column, .language-column {
+    margin-right: 40px;
+    text-align: left;
+}
+
+.skill-level, .language-level {
+    display: flex;
+    margin-top: 5px;
+}
+
+.skill-box {
+    width: 15px;
+    height: 15px;
+    border: 1px solid #ccc;
+    margin: 2px;
+}
+
+.skill-box.filled {
+    background-color: #333;
+}
